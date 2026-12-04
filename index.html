@@ -43,6 +43,10 @@
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
     th, td { border: 1px solid #e5e7eb; padding: 8px; text-align: left; vertical-align: top; word-break: break-word; }
     th { background: #e6f1fb; }
+    .tab { overflow-x: auto; margin-bottom: 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border: 1px solid #e5e7eb; padding: 8px; text-align: left; vertical-align: top; word-break: break-word; }
+    th { background: #e6f1fb; }
   </style>
 </head>
 <body>
@@ -70,10 +74,10 @@
 <p>L'app non applica una propria cifratura a questi dati: sono protetti dai meccanismi di sicurezza di Android. Ti consigliamo di proteggere il dispositivo con PIN, password o impronta.</p>
 <p>Se sul dispositivo è attivo il backup di Android, i dati dell'app possono essere inclusi nella copia salvata sul tuo account Google, secondo le impostazioni del dispositivo e le condizioni di Google.</p>
 <h2>3. Posizione e meteo</h2>
-<p>Se concedi il permesso di localizzazione, l'app rileva la posizione quando salvi una gara, per registrarne il luogo e le condizioni meteo. La posizione non è rilevata in background.</p>
+<p>Se concedi il permesso di localizzazione, l'app rileva la posizione approssimativa (non quella precisa) quando salvi una gara, per registrarne la città e le condizioni meteo. La posizione non è rilevata in background.</p>
 <ul>
-  <li>Le coordinate e l'indirizzo sono salvati sul dispositivo insieme alla gara.</li>
-  <li>Per ricavare l'indirizzo, le coordinate sono elaborate dal servizio di geocodifica del sistema operativo, che su Android è normalmente fornito da Google.</li>
+  <li>Le coordinate approssimative, la città, la regione e il paese sono salvati sul dispositivo insieme alla gara. Puoi aggiungere a mano un indirizzo.</li>
+  <li>Per ricavare la località, le coordinate sono elaborate dal servizio di geocodifica del sistema operativo, che su Android è normalmente fornito da Google.</li>
   <li>Per il meteo, le coordinate arrotondate (circa 1 km) e, per il meteo di una gara passata, la data sono inviate a un servizio intermedio gestito dal Titolare su Cloudflare, che le inoltra a Visual Crossing. A questi servizi non vengono inviati nomi, dati degli atleti o dati sanitari.</li>
   <li>Come ogni servizio Internet, Cloudflare riceve anche l'indirizzo IP del dispositivo. Il servizio intermedio conserva temporaneamente in cache le risposte meteo.</li>
 </ul>
